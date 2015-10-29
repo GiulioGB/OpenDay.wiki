@@ -1,9 +1,10 @@
-TITOLO: Open_Day
+**TITOLO:** Open_Day
 
-DESCRIZIONE OBIETTIVO: 
+**DESCRIZIONE OBIETTIVO:** Progetto di stesura in Android di questionari e progettazione di un sito che fornisca materiali utili all'orientamento dei ragazzi
 
-INDICE
+**INDICE**
 
-TEMPISTICA
+SUDDIVISIONE COMPITI
+TEMPISTICHE
 RISORSE
-ATTIVTA' E RESPONSABLITA'
+ATTIVTA'SVOLTE
