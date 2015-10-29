@@ -1,11 +1,11 @@
-C# - questionari 
+**C# - questionari**
 Lazzara >> grafica C#
 Ballabio - Castelli >> implementazione codice questionari
 
 
-WEB
+**WEB**
 Molteni-Galimberti >> grafica web
 Larovere >> ricerca e inserimento materiali
 
-DOCUMENTAZIONE
+**DOCUMENTAZIONE**
 Mariani >> produzione documentazione GIT
