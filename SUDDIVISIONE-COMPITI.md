@@ -1,14 +1,13 @@
-**C# - questionari**
+**  questionari**
 
-Lazzara >> grafica C#
-Ballabio - Castelli >> implementazione codice questionari
-
+Lazzara >> [[grafica]]
+Ballabio - Castelli >> [[interazione questionari]]
 
 **WEB**
 
-Molteni-Galimberti >> grafica web
-Larovere >> ricerca e inserimento materiali
+Molteni-Galimberti >> [[[grafica web]]
+Larovere >> [[ricerca e inserimento materiali]]
 
 **DOCUMENTAZIONE**
 
-Mariani >> produzione documentazione GIT
+Mariani >> [[produzione documentazione GIT]]
