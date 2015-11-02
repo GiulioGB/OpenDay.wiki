@@ -1,0 +1,1 @@
+Per visualizzare il diagramma dei casi d'uso cliccare sul seguente [link](https://www.dropbox.com/s/c1dx0cts9e2755w/OpenDay.png?dl=0)
