@@ -6,7 +6,7 @@ Informatica
 
 L'informatica è la scienza che si occupa del trattamento dell'informazione mediante procedure automatizzabili. In particolare ha per oggetto lo studio dei fondamenti teorici dell'informazione, della sua computazione a livello logico e delle tecniche pratiche per la sua implementazione e applicazione in sistemi elettronici automatizzati detti quindi sistemi informatici.
 La questione principale che sostiene l'informatica è dunque "come si può automatizzare efficientemente l'elaborazione di informazioni".
-L'informatica, assieme all'elettronica e alle telecomunicazioni unificate insieme sotto la denominazione Information and Communication Technology (ICT).
+L'informatica, assieme all'elettronica e alle telecomunicazioni unificate insieme sotto la denominazione Information and Communication Technology (ICT), rappresenta quella disciplina e allo stesso tempo quel settore economico che ha dato vita e sviluppo alla terza rivoluzione industriale attraverso quella che è comunemente nota come rivoluzione informatica.
 
 Opportunità lavorative
 Perito Informatico: Percorso Formativo E Sbocchi Professionali
@@ -40,4 +40,3 @@ Per ulteriori info scrivere presso l'indirizzo mail indicando un oggetto signifi
 for futher information write at the email address saying a meaningful/relevant object, answers in a few days are guaranteed
 
 orientamentoinformaticosup@gmail.com
-
