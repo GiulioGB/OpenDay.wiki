@@ -1,0 +1,1 @@
+Questa attività consta nel tenere aggiornate le pagine del WIKI che descrivono sia le varie fasi di progettazione e implementazione del progetto.
