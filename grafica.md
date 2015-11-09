@@ -1,0 +1,1 @@
+questa attività consta nel progettare e successivamente implementare quella che dovrà essere l'interfaccia grafica dell'applicazione che permetterà agli alunni di interagire e dunque procedere alla compilazione dei questionari
