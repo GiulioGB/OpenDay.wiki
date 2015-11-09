@@ -1,0 +1,1 @@
+definizione del sito web in tutte le sue parti, ricerca del template da modificare, personalizzazione grafica, ricerca di materiali per inizare a mettere dei contenuti nelle pagine cosi da avere un quadro generale su tutto quello che riguarderà l'ambiente web
