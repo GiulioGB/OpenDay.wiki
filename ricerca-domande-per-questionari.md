@@ -4,3 +4,6 @@ ricercare su internet o inventare dell possibili domande da inserire nelle 2 tip
 
 
 **Per visualizzare il file excel contenente le domande per il questionario personale diverse domande cliccare sul seguente:** [LINK](https://www.dropbox.com/s/mz29pnhh6gyzpgz/Domande%20questionario%20personale.xlsx?dl=0)
+
+
+**Per visualizzare il file access:**[LINK](https://www.dropbox.com/s/s94m5l78ire1skq/ProgettoTecnologia.accdb?dl=0)
