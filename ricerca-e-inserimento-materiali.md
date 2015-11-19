@@ -1,3 +1,3 @@
-**TEMPLATE SITO**http://startbootstrap.com/template-overviews/grayscale/
+**TEMPLATE SITO**[  LINK](http://startbootstrap.com/template-overviews/grayscale/)
 
-**SLIDER IMMAGINI**http://www.jssor.com/demos/simple-fade-slideshow.slider
+**SLIDER IMMAGINI** [  LINK](http://www.jssor.com/demos/simple-fade-slideshow.slider)
