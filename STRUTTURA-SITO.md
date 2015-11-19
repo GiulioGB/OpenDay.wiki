@@ -5,4 +5,4 @@ Invece che costruire un sito basato su un indice che porta a diverse pagine link
 
 **SCREEN DELL'INTERFACCIA INIZIALE versione ING:** [LINK](https://www.dropbox.com/s/todtqwnrx6xwuny/screen2.png?dl=0)
 
-**SITO WEB:** [LINK](https://www.dropbox.com/sh/lt1yo8dnt7e79yy/AAC30IeOv-p-A0RKqz4LqKtla?dl=0)
+**SITO WEB:** [LINK](https://www.dropbox.com/sh/qej92up88yjjghh/AABj5UW9kEHzOEm_0CN9DXrXa?dl=0)
