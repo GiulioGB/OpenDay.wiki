@@ -1,5 +1,5 @@
-Per visualizzare il **diagramma dei casi d'uso** cliccare sul seguente [LINK](https://www.dropbox.com/s/c1dx0cts9e2755w/OpenDay.png?dl=0)
+Per visualizzare il **diagramma dei casi d'uso** cliccare sul seguente [LINK](https://www.dropbox.com/s/8u9wie6kxwcu7u9/OpenDay.png?dl=0)
 
-Per visualizzare lo **schema ER** cliccare sul seguente [LINK](https://www.dropbox.com/s/mix99ssamxrn8pm/ER_OpenDay.jpg?dl=0)
+Per visualizzare lo **schema ER** cliccare sul seguente [LINK](https://www.dropbox.com/s/ax5t94s0m06eerb/ER_OpenDay.jpg?dl=0)
 
 **PSEUDO-SPIEGAZIONE:** L'**esaminatore** in questa situazione rappresentato da noi alunni si preoccuperà di preparare 2 tipologie differenti di **test** 1(conoscenze) 2(GENERALITA'), il test è composto da una serie di **quesiti** di diverse tipologie 1(testo da completare) 2(scelta multipla) 3(V o F) 4(numerico) 3(scelte con tendina). Ad ogni quesito sono assegnate una serie di **risposte** di cui solo alcune giuste. Il test viene svolto attraverso una serie di **tentativi** dagli **alunni**. Al termine di ogni tentativo verrà mostrato il punteggio ottenuto.
