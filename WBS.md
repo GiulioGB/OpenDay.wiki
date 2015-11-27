@@ -3,3 +3,5 @@
 **WBS aggiornata:** [LINK](https://www.dropbox.com/s/31ivs3uf03ep409/WBS.xls?dl=0)
 
 **DIAGRAMMA DELLE CLASSI:** [LINK](https://www.dropbox.com/s/1fe8keqk29jb1qj/DiagrammaClassi.doc?dl=0)
+
+**WAR:** [LINK](https://www.dropbox.com/s/aeniaa4usvdy1hh/WAR.png?dl=0)
