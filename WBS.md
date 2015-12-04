@@ -4,4 +4,4 @@
 
 **DIAGRAMMA DELLE CLASSI:** [LINK](https://github.com/GiulioGB/OpenDay/blob/master/data/DiagrammaClassi.doc)
 
-**WAR:** [LINK](https://www.dropbox.com/s/u9htzavzqodm8eh/WAR2.png?dl=0)
+**WAR:** [LINK](https://github.com/GiulioGB/OpenDay/blob/master/data/WBS.xls)
