@@ -5,5 +5,8 @@ ricercare su internet o inventare dell possibili domande da inserire nelle 2 tip
 
 **Per visualizzare il file excel contenente le domande per il questionario personale diverse domande cliccare sul seguente:** [LINK](https://github.com/GiulioGB/OpenDay/blob/master/data/Domande%20questionario%20personale.xlsx)
 
+--------------
 
-**Per visualizzare entrambi i questionari sia in excel sia in .csv cliccare sul seguente:** [LINK](https://www.dropbox.com/s/s40mb2x75gw4c0d/Domande%20questionario%20personale.zip?dl=0)
+**per visualizzare il file .csv delle conoscenze cliccare sul seguente** [LINK]()  --> nessun collegamento esistente
+
+**pre visualizzare il file .csv delle domande personali cliccare sul link seguente** [LINK]()  --> nessun collegamento esistente
