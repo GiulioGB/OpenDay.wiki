@@ -1,5 +1,6 @@
 Affichè ogni componente sappia come muoversi su GitHub riassumo in questa pagine le operazioni per gestire il **Wiki** e il **caricamente/aggiornamento/ecc del codice**.
 
+----------------------------
 **WIKI**
 
 1. una volta acceduti a GitHub andare nella sezione **WIKI** che si trova subito sotto il titolo del repository (nome progetto)
@@ -10,7 +11,7 @@ Affichè ogni componente sappia come muoversi su GitHub riassumo in questa pagin
 
 4. per eliminare una pagina una volta cliccato sul tasto "EDIT" troveremo il tasto **"DELETE PAGE"**
 
-
+----------------------------
 **GESTIONE FILE**
 
 1. per poter gestire i file da remoto è necessario aver installato **GitBash** sul pc, una volta aperto ci troveremo difronte niente di più che una finestra di comando molto simile al prompt dei compandi.
