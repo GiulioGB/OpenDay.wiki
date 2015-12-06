@@ -10,16 +10,16 @@ Molteni-Galimberti-Larovere-Ballabio >> [[definizione sito web]]
 
 **questionari**
 
-Lazzara >> [[grafica]]
+Lazzara >> [[grafica]] 
 
 Ballabio - Castelli >> [[interazione questionari]]
 
 **web**
 
-Molteni-Galimberti >> [[grafica web]]
+Molteni-Galimberti >> [[ricerca e inserimento materiali]] 
 
-Larovere >> [[ricerca e inserimento materiali]]
+Larovere >> [[grafica web]]
 
 **documentazione**
 
-Mariani >> [[produzione documentazione GIT]]
+Nel mio gruppo ogni componente (chi di più chi di meno contribuirà a tenere aggiornata la documentazione) >> [[produzione documentazione GIT]]
