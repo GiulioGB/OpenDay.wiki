@@ -2,4 +2,4 @@ questa attività consta nel progettare e successivamente implementare quella che
 
 **interfaccia grafica definita su paint** [LINK](https://github.com/GiulioGB/OpenDay/blob/master/images/GUI.png)
 
-**presentazione dell' interfaccia grafica: ** [LINK](https://github.com/GiulioGB/OpenDay/blob/master/data/presentazione%20pp%20progetto.odp)
+**presentazione dell' interfaccia grafica:** [LINK](https://github.com/GiulioGB/OpenDay/blob/master/data/presentazione%20pp%20progetto.odp)
