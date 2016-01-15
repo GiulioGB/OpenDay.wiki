@@ -1,3 +1,5 @@
+**PER VISUALIZZARE LA RAPPRESENTAZIONE DELL'ORGANIGRAMMA cliccare sul seguente [LINK](https://github.com/GiulioGB/OpenDay/blob/master/images/organigramma.png)
+
 ## **COMPONENTI GRUPPO**
 
 ### **Ballabio Giulio**
