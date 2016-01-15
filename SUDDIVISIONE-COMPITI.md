@@ -1,3 +1,5 @@
+**PER VISUALIZZARE LA MATRICE DELLE REPONSABILITA' cliccare sul seguente [LINK]();
+
 **FASE INIZIALE DI PROGETTAZIONE:**
 
 Lazzara-Ballabio >> [[grafica]]
