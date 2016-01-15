@@ -1,4 +1,6 @@
-**PER VISUALIZZARE LA MATRICE DELLE REPONSABILITA' cliccare sul seguente [LINK]()
+**PER VISUALIZZARE LA MATRICE DELLE REPONSABILITA' cliccare sul seguente [LINK](https://github.com/GiulioGB/OpenDay/blob/master/images/Matrice%20delle%20responsabilit%C3%A0.png)
+______________________________________________________________
+**SEGUE UNA PSEUDO MATRICE DELLE RESP.**
 
 **FASE INIZIALE DI PROGETTAZIONE:**
 
